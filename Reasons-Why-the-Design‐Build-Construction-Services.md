@@ -20,8 +20,6 @@ Design-build construction helps you stay on budget by integrating cost estimates
 
 Value engineering is a comprehensive strategy to examine a project's operations in order to identify methods to enhance its value. Using value engineering in design-build construction enables the team to discover methods for saving costs without compromising quality. This forethought ensures that projects meet consumer needs and stay within budget.
 
-![remodeling-contractor-kmr-Picsart-AiImageEnhancer](https://github.com/user-attachments/assets/0e6f4648-8016-4567-907d-10d4102c9c9b)
-
 **Isolation of The Responsible Party**
 
 One of the best aspects of design-build building is that it eliminates intermediaries. Using a large number of designers and contractors in traditional construction methods can lead to confusion and disputes over responsibilities. Design-build construction addresses these challenges by consolidating all duties into a single contract.
