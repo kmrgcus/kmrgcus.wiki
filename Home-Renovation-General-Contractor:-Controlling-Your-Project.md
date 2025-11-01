@@ -1,6 +1,6 @@
 _**Hiring Home Renovation General Contractor is the optimal method of project management. The Home Renovation Contractor oversees all the workers. They oversee the budget and the permits. This expert handling will have the renovation done on time. It is successfully done.**_
 
-![alt](https://www.behance.net/gallery/237697303/Home-Renovation-General-Contractor)
+![alt](http://kmrgcus.pbworks.com/f/imgi_41_preview_Image_2.jpg)
 
 A home remodeling is a big project. The best way to deal with the job is by hiring a [**General Contractor for Home Remodeling**](https://www.kmr-gc.com/home-improvement-contractors-remodeling-boca-raton-delray-beach-lake-worth-boynton-beach/). The contractor serves as the project leader. They oversee the calendar. They oversee the budget. They coordinate all the laborers. This makes the whole process easy for the homeowner. They make sure the remodel is done well.
 
