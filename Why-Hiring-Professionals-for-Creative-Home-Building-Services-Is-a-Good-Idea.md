@@ -10,7 +10,7 @@ If you choose an expert service, their experience speaks for itself. They know e
 
 **Custom Designs That Show Who You Are**
 
-Your house must give a vibe like the story you're telling. Professional [Affordable Custom Home Builder](https://www.kmr-gc.com/) listen to you, make plans, and build places that work for you. They make changes, not copies. You like the way everything is laid out, colored, and shaped. They let you try out new styles and artistic touches while keeping comfort in mind. It's easy to combine functionality and style if you have the right team. This makes your house feel warm, friendly, and completely yours.
+Your house must give a vibe like the story you're telling. Professional [**Affordable Custom Home Builder**](https://www.kmr-gc.com/) listen to you, make plans, and build places that work for you. They make changes, not copies. You like the way everything is laid out, colored, and shaped. They let you try out new styles and artistic touches while keeping comfort in mind. It's easy to combine functionality and style if you have the right team. This makes your house feel warm, friendly, and completely yours.
 
 **Being Able to Use Modern Tools and Trusted Networks**
 
