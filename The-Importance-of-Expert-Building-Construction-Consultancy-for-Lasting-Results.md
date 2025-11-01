@@ -1,6 +1,6 @@
 _**A skilled building designer helps you construct quicker, smarter, and better.  They create high-quality structures using their ideas and technical talents. Professional planning makes sure that your dream home, a business place, or an industrial building is always beautiful, safe, and successful.**_
 
-![alt](url)
+![alt](http://kmrgcus.pbworks.com/f/1761996998/imgi_37_preview_Image_6.jpg)
 
 A thought is the start of every great building. However, it takes skill to turn that thought into something real. Professional builders and designers know how to turn ideas into strong, smart, and beautiful places. Plans for [**Building Construction Design**](https://www.kmr-gc.com/design-build-palm-beach-fl/) really help in this case. They use both their imagination and their skill to make houses that look great and last for a long time.
 
