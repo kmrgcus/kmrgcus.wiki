@@ -12,7 +12,7 @@ The [**Sustainable Building Design and Construction Firm**](https://www.kmr-gc.c
 
 **Creating Modern Building Design**
 
-A Design Build Firms often focuses on modern building design. This includes using efficient materials. It includes creating highly functional spaces. The design team works to maximize natural light and ensure great ventilation and layouts suitable for the specific lifestyle of the client.
+A Design Build Firms often focuses on [**Modern Building Design**](https://www.google.co.in/search?q=KMR+Enterprises&ludocid=11288828127342309341&lpsid=CIHM0ogKEM_Nquzo69CpxAE&source=sh/x/localposts/m1/1&lsig=AB86z5XeVG_GfYINaW2vdBqmaXLt&shndl=-1&shem=dais,shrtsdl&kgs=7cc37293d0c0f16b&utm_source=dais,shrtsdl,sh/x/localposts/m1/1&zx=1763114739015&no_sw_cr=1). This includes using efficient materials. It includes creating highly functional spaces. The design team works to maximize natural light and ensure great ventilation and layouts suitable for the specific lifestyle of the client.
 
 The firm also takes care of local regulations. They ensure the plans meet all building codes. They manage the permitting process. This complex paperwork is handled by experts. This allows the client to focus on the design choices. It frees the client from the administrative burden.
 
