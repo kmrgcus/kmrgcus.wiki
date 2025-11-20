@@ -1,6 +1,6 @@
 _**Manufactured homes are a potential solution to the current problems facing houses in the country. The mixture of low prices, high building standards, and the choice of the way of life is appealing to a variety of buyers. Realizing the real advantages assists in defeating the old-fashioned prejudices towards factory-built housing. These are the feasible modern alternatives to your journey to homeownership.**_
 
-![alt](url)
+![alt](http://kmrgcus.pbworks.com/f/imgi_10_Moden-Design-Build-Home-in-Delray.jpg)
 
 Homeownership is no longer accessible to many Americans with increasing real estate costs. The construction costs are still increasing in the traditional mode as the wages are struggling to keep up. Manufactured housing is a viable option that does not sacrifice quality and comfort. These pre-fabricated houses are amazing in features and affordable in cost. Deciding to [**Build Manufactured Home**](https://www.kmr-gc.com/custom-home-builder-home-construction-boca-raton-lake-worth-delray-beach-boynton-beach/) opens doors to ownership previously thought impossible.
 
