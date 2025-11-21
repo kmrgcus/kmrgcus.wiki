@@ -2,7 +2,7 @@ _**Design Build Firms present a modern and efficient way of constructing a build
 
 ![alt](http://kmrgcus.pbworks.com/f/imgi_35_preview_Image_8.jpg)
 
-Building a custom property requires a strong plan. It requires expert execution. [**Design Build Firms**](https://www.kmr-gc.com/) offer a unified approach to construction. They combine the architectural design phase with the actual building phase. This integrated method simplifies the entire process for the client. It provides a single point of responsibility. This reduces confusion. It reduces delays. This advanced method of construction is growing in popularity.
+Building a custom property requires a strong plan. It requires expert execution. Design Build Firms offer a unified approach to construction. They combine the architectural design phase with the actual building phase. This integrated method simplifies the entire process for the client. It provides a single point of responsibility. This reduces confusion. It reduces delays. This advanced method of construction is growing in popularity.
 
 **What Design Build Firms Offer**
 
