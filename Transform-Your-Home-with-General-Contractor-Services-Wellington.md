@@ -10,7 +10,7 @@ Conventional construction involves the employment of different teams in designin
 
 **Project Management in Detail**
 
-The right [**General Contractor Services Wellington**](https://www.kmr-gc.com/) team handles everything from initial sketches to final inspections. They arrange permits, take care of subcontractors and quality control at all levels. Your contractor acts as your representative and he/she defend your interests at the same time, keeping realistic schedules. They can foresee the challenges even before they turn to be issues and plan accordingly. This overall strategy ensures projects are on time and on budget. You are regularly updated and communicated with and the whole process.
+The right General Contractor Services Wellington team handles everything from initial sketches to final inspections. They arrange permits, take care of subcontractors and quality control at all levels. Your contractor acts as your representative and he/she defend your interests at the same time, keeping realistic schedules. They can foresee the challenges even before they turn to be issues and plan accordingly. This overall strategy ensures projects are on time and on budget. You are regularly updated and communicated with and the whole process.
 
 **Tailor Made Solutions to Each Property**
 
