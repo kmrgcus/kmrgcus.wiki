@@ -1,8 +1,8 @@
 _**A home that was properly built stays good over time. Every part of the building stays in line with building standards. This is seen by people who might buy. They like current features and well-thought-out plans. This makes your home more valuable when you want to sell it.**_
 
-![alt](url)
+![alt](https://gitlab.com/kmr-enterprises1/kmrgcus/-/wikis/uploads/4ecef2fb2b3c42924b0e69c576ced426/imgi_18_slide-1.jpg)
 
-Making plans for a house is more than just drawing lines on paper. It is the start of a life story and a place designed to provide warmth, help growth, and have long-lasting value. Getting help from professionals for [Building House Designs](https://www.kmr-gc.com/design-build-palm-beach-fl/) is the first thing you should do to make your home feel unique, useful, and exciting. Good planners do more than just make plans. They make things possible. With their help, homes can turn their dreams into places that are really useful for modern life.
+Making plans for a house is more than just drawing lines on paper. It is the start of a life story and a place designed to provide warmth, help growth, and have long-lasting value. Getting help from professionals for [**Building House Designs**](https://www.kmr-gc.com/design-build-palm-beach-fl/) is the first thing you should do to make your home feel unique, useful, and exciting. Good planners do more than just make plans. They make things possible. With their help, homes can turn their dreams into places that are really useful for modern life.
 
 **Vision from an Expert That Turns Ideas into Reality**
 
