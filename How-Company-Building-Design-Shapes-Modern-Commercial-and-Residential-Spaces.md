@@ -1,6 +1,6 @@
 _**Professional Company Building Design creates functional, efficient, and visually appealing spaces for both commercial and residential projects. With expert Kitchen Design Boca Raton FL, homeowners can enjoy well-planned kitchens that blend style, durability, and everyday usability.**_
 
-![alt](https://lh3.googleusercontent.com/sitesv/AAzXCkfDJxy7AM2FpWzQxRppekc_zt0UNFT_VNHZm-GCxR1a5tNPB0JXiaKxDOIQ96oaInQ17xnKbyJeU_kbp7oJUrR4loWsHUlaG2bfufmOoRcJfuwSgDDH5nsRHLcv6hl7MUy6XMTW8M_E9IuXVy-ppFS5uGzKhzWMp_XlQkBpvVN26fKxiaPfrWrWAYJHECE9UnsiHJyWi2s6V3Q31VDLwtAm35p4bkDnkvlw=w1280)
+![alt](https://nextjournal.com/data/QmQBspwn58wES2tBZ1dG2aTRaN57cAYjoEbutZozTsTJdH?filename=imgi_25_casestudy-kmr-06.jpg&content-type=image/jpeg)
 
 Behind every functional, beautiful building is thoughtful planning. Walls don’t simply rise on their own, and great spaces don’t happen by accident. They are the result of intentional [**Company Building Design**](https://www.kmr-gc.com/design-build-palm-beach-fl/), where vision, structure, and usability come together. Whether it’s a commercial office, a retail space, or a residential renovation, smart design decisions influence how people work, live, and interact with their surroundings.
 
